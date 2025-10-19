@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+
+El primer paso al ponerte a desarrollar siempre es hacer "npm install" y "npm run dev".
+Una vez el servidor está levantado, entonces puedes empezar a desarrollar los cambios.
