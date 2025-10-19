@@ -1,0 +1,10 @@
+version: "2"
+
+authtoken: 34ICruYY6k184EYAHK0ECg9ZOhe_6CMaas2h61cT8C8AvafdF
+
+tunnels:
+  vite-app:
+    proto: http
+    addr: 5173
+    domain: untraduced-pyruvic-freeda.ngrok-free.dev
+    inspect: true

@@ -1,0 +1,18 @@
+# Ngrok Configuration Example
+# Copy this file to ngrok.yml and fill in your credentials
+# NEVER commit ngrok.yml to git - it's already in .gitignore
+
+version: "2"
+
+# Get your authtoken from: https://dashboard.ngrok.com/get-started/your-authtoken
+authtoken: YOUR_AUTHTOKEN_HERE
+
+# Tunnel configuration
+tunnels:
+  vite-app:
+    proto: http
+    addr: 5173
+    # Uncomment and add your custom domain if you have one
+    # domain: your-custom-domain.ngrok.app
+    inspect: true
+
